@@ -18,7 +18,7 @@ HelpDesk Pro provides a centralized workspace where organizations can manage sup
 - **Audit Activity:** Track important actions within the platform.
 - **Docker Support:** Run the application locally using Docker Compose.
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 | Technology | Purpose |
 |---|---|
@@ -138,7 +138,7 @@ The application uses priority-based SLA targets:
 | Medium | 24 hours |
 | Low | 72 hours |
 
-## 🧪 Testing
+## Testing
 
 Run the backend test suite using:
 
@@ -172,6 +172,4 @@ The following features are not included yet:
 
 GitHub: [@arnavchamoli27](https://github.com/arnavchamoli27)
 
----
 
-⭐ If you find this project interesting, feel free to explore the repository and its implementation.
